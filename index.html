@@ -428,15 +428,19 @@ i.dia{display:inline-block;width:8px;height:8px;background:#F5E03A;transform:rot
 .app-stage .phone.scr-mix{padding-left:20px;padding-right:20px}
 .app-stage .scr-mix .p-hero-3d{margin-left:-20px;margin-right:-20px;margin-bottom:28px}
 .app-stage .t-trio{padding-bottom:8px}
-.app-tab{position:sticky;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:24px -20px 0;
- padding:10px 8px calc(env(safe-area-inset-bottom,0px) + 10px);background:color-mix(in srgb,var(--bg) 82%,transparent);
- -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-top:1px solid var(--line)}
+.app-tab{position:sticky;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;
+ margin:28px 4px calc(env(safe-area-inset-bottom,0px) + 12px);padding:5px;border-radius:999px;isolation:isolate;
+ background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.05)),color-mix(in srgb,var(--bg) 35%,transparent);
+ -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+ border:1px solid rgba(255,255,255,.14);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.32),inset 0 -1px 1px rgba(255,255,255,.08),inset 0 0 18px rgba(255,255,255,.04),0 10px 30px rgba(0,0,0,.5),0 2px 6px rgba(0,0,0,.3)}
+.app-tab::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+ background:radial-gradient(120% 90% at 50% -30%,rgba(255,255,255,.18),transparent 60%)}
 .app-stage .phone.scr-mix{padding-bottom:0!important}
-@media (min-width:601px){.app-tab{border-radius:0 0 40px 40px}}
-.app-tab a{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:44px;justify-content:center;
- font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-decoration:none}
-.app-tab a.on{color:var(--accent)}
-.app-tab .ic{display:inline-flex;width:22px;height:22px}
+.app-tab a{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:50px;justify-content:center;border-radius:999px;
+ font-size:10.5px;font-weight:600;color:rgba(255,255,255,.78);text-decoration:none}
+.app-tab a.on{color:var(--accent);background:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.16)}
+.app-tab .ic{display:inline-flex;width:23px;height:23px}
 .app-tab .ic svg{width:100%;height:100%}
 .vl{display:block;width:100%;height:auto;margin-top:6px;overflow:visible}
 .vl text{font-size:10px;fill:var(--muted);font-family:var(--body);font-variant-numeric:tabular-nums}
