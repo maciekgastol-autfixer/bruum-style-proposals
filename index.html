@@ -418,6 +418,8 @@ i.dia{display:inline-block;width:8px;height:8px;background:#F5E03A;transform:rot
  radial-gradient(90% 38% at 50% 0%,color-mix(in srgb,var(--accent) 16%,transparent),transparent 100%) no-repeat,
  radial-gradient(70% 26% at 50% 22%,rgba(92,116,168,.22),transparent 100%) no-repeat,
  linear-gradient(180deg,#1A2030 0,#121724 260px,var(--bg) 560px) no-repeat,var(--bg)}
+/* app preview: ring tracks readable on the gradient */
+.app-stage .t-ring svg circle:first-child,.app-stage .cov-r svg circle:first-child{stroke:color-mix(in srgb,var(--fg) 16%,transparent)}
 /* app preview: more air, fewer secondary details */
 .app-stage .phone.scr-mix{padding-left:20px;padding-right:20px}
 .app-stage .scr-mix .p-hero-3d{margin-left:-20px;margin-right:-20px;margin-bottom:28px}
